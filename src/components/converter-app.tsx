@@ -368,7 +368,7 @@ export function ConverterApp() {
                   className="field-control"
                   type="number"
                   min={0.5}
-                  max={20}
+                  max={60}
                   step={0.1}
                   value={duration}
                   disabled={busy}
