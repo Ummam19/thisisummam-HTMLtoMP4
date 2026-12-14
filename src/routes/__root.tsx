@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Kinora";
+const APP_NAME = "Kinetic";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -13,7 +13,7 @@ export const Route = createRootRoute({
       { title: APP_NAME },
       {
         name: "description",
-        content: "Ubah file HTML menjadi video MP4. Rasio dan durasi mengikuti visual halaman.",
+        content: "Turn animated HTML into a downloadable MP4 in your browser.",
       },
       { name: "theme-color", content: "#000000" },
     ],
@@ -25,7 +25,7 @@ export const Route = createRootRoute({
     ],
   }),
   component: () => (
-    <html lang="id" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
