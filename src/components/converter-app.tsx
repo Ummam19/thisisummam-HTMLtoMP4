@@ -224,7 +224,7 @@ export function ConverterApp() {
 
   async function convert() {
     if (!html || !stage || !size || busy) return;
-    if (frames > 600) {
+    if (frames > 3600) {
       setError(
         `That's ${frames} frames. Keep it under 600 — shorten the duration or use 30 FPS.`,
       );
