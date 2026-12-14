@@ -77,7 +77,7 @@ export function durationNote(reason: DurationGuess["reason"]): string | null {
     case "mixed":
       return "An infinite loop is also running — duration follows the finite animation cycle.";
     case "capped":
-      return "Detected duration was over 20 seconds — capped so the browser can finish encoding.";
+      return "Detected duration was over 60 seconds — capped so the browser can finish encoding.";
     default:
       return null;
   }
