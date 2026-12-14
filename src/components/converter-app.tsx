@@ -310,7 +310,7 @@ export function ConverterApp() {
     <main className="app">
       <header className="topbar">
         <div>
-          <h1 className="brand-name">Kinetic</h1>
+          <h1 className="brand-name">thisisummam</h1>
           <p className="brand-sub">Animated HTML to MP4</p>
         </div>
         <div className="controls">
