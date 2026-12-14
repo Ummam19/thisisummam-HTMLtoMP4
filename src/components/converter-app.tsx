@@ -377,7 +377,7 @@ export function ConverterApp() {
                     durationDirty.current = true;
                     const next = Number(event.target.value);
                     if (!Number.isFinite(next)) return;
-                    setDuration(Math.min(20, Math.max(0.5, next)));
+                    setDuration(Math.min(60, Math.max(0.5, next)));
                     setReason(null);
                   }}
                 />
