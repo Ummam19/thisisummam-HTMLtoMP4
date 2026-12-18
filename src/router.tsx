@@ -6,6 +6,7 @@ import { routeTree } from "./routeTree.gen";
 export function getRouter() {
   return createRouter({
     routeTree,
+    basepath: "/htmltomp4",
     rewrite: previewPathRewrite(),
     defaultErrorComponent: AppErrorComponent,
   });
